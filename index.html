@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikansi Cars - Book Car Services and Rentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Vikansi Cars</h1>
+        <p>Your trusted partner for car services and rentals</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#rentals">Rentals</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <section id="services">
+        <h2>Car Services</h2>
+        <p>We offer a wide range of car services including:</p>
+        <ul>
+            <li>denting repair</li>
+            <li>painting</li>
+            <li>foam washing</li>
+            <li>Interior Cleaning</li>
+            <li>Exterior Detailing</li>
+            <li>Car Service</li>
+            <li>Consultancy</li>
+        </ul>
+    </section>
+
+    <section id="rentals">
+        <h2>Car Rentals</h2>
+        <p>Choose from our fleet of vehicles:</p>
+        <ul>
+            <li>ertiga</li>
+            <li>baleno</li>
+            <li>fronks</li>
+            <li>any other model</li>
+        </ul>
+    </section>
+
+    <section id="booking">
+        <h2>Book Your Service or Rental</h2>
+        <form id="bookingForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="serviceType">Service Type:</label>
+            <select id="serviceType" required>
+                <option value="">Select</option>
+                <option value="service">Car Service</option>
+                <option value="rental">Car Rental</option>
+            </select>
+
+            <label for="details">Details:</label>
+            <textarea id="details" placeholder="Describe your service or rental needs"></textarea>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </section>
+
+    <section id="about">
+        <h2>About Vikansi Cars</h2>
+        <p>Vikansi Cars is your trusted partner for car services and rentals. We provide high-quality services to keep your vehicle in top condition.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Vikansi Cars. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
